@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BelajarPas — Kuis Gaya Belajar Gratis untuk Siswa SMA &amp; Mahasiswa</title>
+  <meta name="description" content="Kenali gaya belajar dominanmu (Visual, Auditori, atau Kinestetik) dalam 2 menit lewat 8 pertanyaan singkat, lengkap dengan tips belajar praktis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" id="brandHome" aria-label="BelajarPas Beranda">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+        </span>
+        <span class="brand-text">Belajar<strong>Pas</strong></span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#masalah">Kenapa Penting</a>
+        <a href="#manfaat">Manfaat</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <button type="button" class="btn btn-primary btn-sm" data-action="start-quiz">Mulai Kuis Gratis</button>
+      </nav>
+      <button type="button" class="btn btn-primary btn-sm nav-mobile-cta" data-action="start-quiz">Mulai Kuis</button>
+    </div>
+  </header>
+
+  <!-- ==================== LANDING PAGE VIEW ==================== -->
+  <main id="landingView">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            Kuis Gaya Belajar · Khusus Siswa SMA &amp; Mahasiswa
+          </div>
+          <h1 class="hero-title">
+            Capek Belajar Berjam-jam Tapi Cepat Lupa? Cari Tahu <span class="text-accent">Gaya Belajar</span> yang Pas Buatmu.
+          </h1>
+          <p class="hero-subtitle">
+            Setiap orang punya cara menyerap materi yang berbeda. Jawab <strong>8 pertanyaan singkat</strong> di BelajarPas dan temukan apakah kamu tipe <strong>Visual</strong>, <strong>Auditori</strong>, atau <strong>Kinestetik</strong>—lengkap dengan tips belajar praktis yang langsung bisa dipakai hari ini.
+          </p>
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg" data-action="start-quiz">
+              Mulai Kuis Sekarang — Gratis
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+            <a href="#cara-kerja" class="btn btn-ghost btn-lg">Lihat Cara Kerjanya</a>
+          </div>
+          <div class="hero-trust-row">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Cuma 2 menit
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              8 pertanyaan ringan
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Tanpa bikin akun / login
+            </span>
+          </div>
+        </div>
+
+        <!-- Visual Preview Card -->
+        <div class="hero-visual" aria-label="Contoh tampilan hasil BelajarPas">
+          <div class="preview-card">
+            <div class="preview-header">
+              <span class="preview-pill">Contoh Hasil Kuis</span>
+              <span class="preview-time">~2 menit</span>
+            </div>
+            <div class="preview-result-head">
+              <div class="preview-icon visual-bg">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <div>
+                <div class="preview-label">Gaya Belajar Dominan</div>
+                <div class="preview-type">Tipe Visual (63%)</div>
+              </div>
+            </div>
+            <div class="preview-bars">
+              <div class="mini-bar-row">
+                <div class="mini-bar-meta"><span>Visual</span><strong>63%</strong></div>
+                <div class="mini-track"><div class="mini-fill fill-visual" style="width: 63%"></div></div>
+              </div>
+              <div class="mini-bar-row">
+                <div class="mini-bar-meta"><span>Auditori</span><strong>25%</strong></div>
+                <div class="mini-track"><div class="mini-fill fill-auditori" style="width: 25%"></div></div>
+              </div>
+              <div class="mini-bar-row">
+                <div class="mini-bar-meta"><span>Kinestetik</span><strong>12%</strong></div>
+                <div class="mini-track"><div class="mini-fill fill-kinestetik" style="width: 12%"></div></div>
+              </div>
+            </div>
+            <div class="preview-tip-box">
+              <strong>Tips singkat untukmu:</strong>
+              <p>Ubah ringkasan bab jadi <em>mind map</em> 1 halaman dengan 3 warna stabilo berbeda biar lebih cepat ingat saat ujian.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="section section-alt" id="masalah">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Masalah yang Sering Dialami</span>
+          <h2 class="section-title">Bukan Kamu yang Kurang Pintar—Mungkin Cara Belajarmu Belum Cocok</h2>
+          <p class="section-desc">Banyak siswa SMA dan mahasiswa memaksa diri belajar dengan cara yang tidak sesuai dengan pola kerja otaknya.</p>
+        </div>
+        <div class="cards-3">
+          <article class="info-card">
+            <div class="card-icon icon-rose">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Sudah Belajar Lama, Tapi Gampang Blank</h3>
+            <p>Sudah baca buku berlembar-lembar semalaman, eh pas menghadapi ulangan, UTBK, atau ujian kuliah malah lupa isinya.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon icon-amber">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Ikut Cara Belajar Teman Malah Stres</h3>
+            <p>Teman cepat paham cuma dari dengar rekaman, sementara kamu butuh gambar atau praktik langsung biar masuk di kepala.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon icon-indigo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3>Bingung Mulai dari Metode yang Mana</h3>
+            <p>Banyak tips belajar di media sosial, tapi kamu belum tahu mana yang benar-benar efektif buat kebiasaan belajarmu sendiri.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits & 3 Styles Section -->
+    <section class="section" id="manfaat">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Manfaat Mengikuti BelajarPas</span>
+          <h2 class="section-title">Apa yang Langsung Kamu Dapatkan Setelah Selesai Kuis?</h2>
+        </div>
+        <div class="benefit-grid">
+          <div class="benefit-list">
+            <div class="benefit-item">
+              <span class="check-circle">1</span>
+              <div>
+                <h3>Peta Gaya Belajar Dominan &amp; Persentasenya</h3>
+                <p>Lihat komposisi lengkap antara Visual, Auditori, dan Kinestetik—termasuk kalau kamu punya gaya belajar kombinasi.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <span class="check-circle">2</span>
+              <div>
+                <h3>Tips Belajar Praktis &amp; Siap Pakai</h3>
+                <p>Rekomendasi metode mencatat, menghafal, dan persiapan ujian/presentasi yang spesifik sesuai hasilmu—bukan teori panjang.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <span class="check-circle">3</span>
+              <div>
+                <h3>Hemat Waktu Belajar Lebih Efektif</h3>
+                <p>Fokus pada teknik yang benar-benar bekerja untukmu sehingga waktu belajar terasa lebih ringan dan hasilnya maksimal.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="styles-showcase">
+            <div class="style-mini-card border-visual">
+              <span class="style-tag tag-visual">Visual</span>
+              <h4>Paham Lewat Gambar &amp; Pola</h4>
+              <p>Cepat menyerap materi lewat diagram, mind map, warna catatan, dan visualisasi slide.</p>
+            </div>
+            <div class="style-mini-card border-auditori">
+              <span class="style-tag tag-auditori">Auditori</span>
+              <h4>Paham Lewat Suara &amp; Diskusi</h4>
+              <p>Kuat menangkap penjelasan lisan, diskusi kelompok, podcast edukasi, atau membaca bersuara.</p>
+            </div>
+            <div class="style-mini-card border-kinestetik">
+              <span class="style-tag tag-kinestetik">Kinestetik</span>
+              <h4>Paham Lewat Praktik &amp; Aksi</h4>
+              <p>Paling cepat menguasai materi saat langsung latihan soal, simulasi, atau mencoba sendiri.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section section-alt" id="cara-kerja">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Cara Kerja</span>
+          <h2 class="section-title">Cuma 3 Langkah Simpel, Selesai dalam 2 Menit</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Jawab 8 Pertanyaan Ringan</h3>
+            <p>Pilih jawaban yang paling menggambarkan kebiasaan belajarmu sehari-hari di sekolah atau kampus.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Isi Nama &amp; Email</h3>
+            <p>Masukkan nama panggilan dan email singkat untuk menampilkan hasil personal milikmu.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Lihat Hasil &amp; Tips Belajar</h3>
+            <p>Langsung dapatkan hasil gaya belajar dominan, grafik persentase, dan tips praktis yang bisa kamu simpan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Siap Belajar Lebih Cerdas, Bukan Cuma Lebih Lama?</h2>
+            <p>Cek gaya belajarmu sekarang secara gratis—cuma 8 pertanyaan, langsung keluar hasilnya.</p>
+          </div>
+          <button type="button" class="btn btn-accent btn-lg" data-action="start-quiz">
+            Cek Gaya Belajarku Sekarang
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== QUIZ APPLICATION VIEW ==================== -->
+  <section id="quizView" class="quiz-shell hidden" aria-live="polite">
+    <div class="container quiz-container">
+      <div class="quiz-top-bar">
+        <button type="button" class="back-link" id="backToLandingBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Kembali ke Halaman Utama
+        </button>
+        <span class="quiz-badge-pill">Kuis Gaya Belajar</span>
+      </div>
+
+      <!-- Step A: 8 Questions -->
+      <div id="questionStage" class="quiz-card">
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span id="questionCounter">Pertanyaan 1 dari 8</span>
+            <span id="progressPercent">13%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressBar" style="width: 12.5%"></div>
+          </div>
+        </div>
+
+        <h2 class="question-text" id="questionText">Memuat pertanyaan...</h2>
+        <div class="options-list" id="optionsList" role="radiogroup" aria-labelledby="questionText"></div>
+
+        <div class="quiz-nav-actions">
+          <button type="button" class="btn btn-ghost" id="prevQuestionBtn">Sebelumnya</button>
+          <button type="button" class="btn btn-primary" id="nextQuestionBtn" disabled>Lanjut</button>
+        </div>
+      </div>
+
+      <!-- Step B: Lead Capture Form (Dummy, before showing result) -->
+      <div id="leadStage" class="quiz-card hidden">
+        <div class="lead-badge">Langkah Terakhir · 8/8 Terjawab!</div>
+        <h2 class="lead-title">Hasil Gaya Belajarmu Sudah Siap 🎉</h2>
+        <p class="lead-subtitle">Isi nama dan email terlebih dahulu untuk melihat hasil lengkap gaya belajar beserta tips praktis khusus untukmu.</p>
+
+        <form id="leadForm" novalidate>
+          <div class="form-group">
+            <label for="userName">Nama Lengkap / Panggilan <span class="req">*</span></label>
+            <input type="text" id="userName" name="userName" placeholder="Contoh: Rina Putri" autocomplete="name" required />
+            <span class="field-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="userEmail">Alamat Email <span class="req">*</span></label>
+            <input type="email" id="userEmail" name="userEmail" placeholder="contoh: rina@email.com" autocomplete="email" required />
+            <span class="field-error" id="emailError"></span>
+          </div>
+          <p class="dummy-notice">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            Mode demo: formulir ini bersifat simulasi (dummy), data hanya diproses di browser dan tidak disimpan ke server.
+          </p>
+          <div class="quiz-nav-actions">
+            <button type="button" class="btn btn-ghost" id="backToLastQBtn">Cek Jawaban</button>
+            <button type="submit" class="btn btn-primary btn-lg">Lihat Hasil Saya</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Step C: Result Screen -->
+      <div id="resultStage" class="quiz-card result-card hidden">
+        <div class="result-top">
+          <div class="result-greeting" id="resultGreeting">Halo!</div>
+          <div class="result-badge-wrap" id="resultBadgeWrap"></div>
+          <h2 class="result-headline" id="resultHeadline">Tipe Visual</h2>
+          <p class="result-summary" id="resultSummary"></p>
+        </div>
+
+        <div class="result-scores-box">
+          <h3>Komposisi Gaya Belajarmu</h3>
+          <div class="score-bars" id="scoreBars"></div>
+        </div>
+
+        <div class="result-tips-box">
+          <h3>Tips Belajar Praktis untukmu</h3>
+          <ul class="tips-list" id="tipsList"></ul>
+        </div>
+
+        <div class="result-actions">
+          <button type="button" class="btn btn-primary" id="copyResultBtn">Salin Ringkasan Hasil</button>
+          <button type="button" class="btn btn-ghost" id="retakeQuizBtn">Ulangi Kuis</button>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Belajar<strong>Pas</strong></div>
+        <p class="footer-note">Produk fiktif simulasi kuis gaya belajar untuk siswa SMA &amp; mahasiswa.</p>
+      </div>
+      <button type="button" class="tracking-toggle-btn" id="openTrackingDrawerBtn">
+        <span class="dot-live"></span>
+        Simulasi Tracking (UTM &amp; Pixel)
+      </button>
+    </div>
+  </footer>
+
+  <!-- Interactive Tracking Simulation Inspector (Connects Section 2 & Section 3) -->
+  <aside class="tracking-drawer hidden" id="trackingDrawer" aria-label="Inspector Simulasi Tracking">
+    <div class="drawer-head">
+      <div>
+        <strong>Inspector Simulasi Tracking</strong>
+        <span class="drawer-sub">Mode Demo · Tanpa Pixel ID Asli</span>
+      </div>
+      <button type="button" class="drawer-close" id="closeTrackingDrawerBtn" aria-label="Tutup panel">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-section">
+        <div class="drawer-label">Parameter UTM Terdeteksi di URL</div>
+        <div id="utmDisplay" class="code-box"></div>
+      </div>
+      <div class="drawer-section">
+        <div class="drawer-label">Log Simulasi Event Meta Pixel</div>
+        <ul id="pixelLogList" class="pixel-log"></ul>
+      </div>
+    </div>
+  </aside>
+
+  <script src="./app.js"></script>
+</body>
+</html>
