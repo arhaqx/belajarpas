@@ -15,7 +15,3 @@ Cukup buka `index.html` langsung di browser, atau jalankan server statis sederha
 npx serve .
 ```
 
-## Cara Deploy Cepat (Gratis)
-- **Vercel:** Upload/hubungkan folder ini ke Vercel (`npx vercel` atau import repo GitHub).
-- **Netlify Drop:** Drag & drop folder `belajarpas` ke https://app.netlify.com/drop untuk langsung mendapat URL live.
-- **GitHub Pages:** Push ke repository GitHub publik lalu aktifkan Settings → Pages → Branch `main`.
